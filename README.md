@@ -94,3 +94,7 @@ plugin.js  ──bundled registry──▶  all teams browseable offline
 
 The Expert Center view inside Hermes Desktop: browse 55 teams / 353 experts,
 install a team to cache its contracts locally, or summon any expert on the fly.
+
+## Support
+
+<a href="https://ko-fi.com/tuandev"><img src="https://raw.githubusercontent.com/tuancookiez-hub/.github/main/assets/kofi.png" width="640" alt="Buy me a coffee: scan the code or click to open ko-fi.com/tuandev"></a>
