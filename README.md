@@ -1,5 +1,12 @@
 # Hermes Experts Plugin
 
+[![MIT License](https://img.shields.io/github/license/tuancookiez-hub/hermes-experts-plugin)](LICENSE)
+[![JavaScript](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-experts-plugin)](https://github.com/tuancookiez-hub/hermes-experts-plugin/search?l=javascript)
+[![Hermes plugin](https://img.shields.io/badge/Hermes-Desktop_plugin-informational)](https://hermes-agent.nousresearch.com)
+[![tag](https://img.shields.io/github/v/tag/tuancookiez-hub/hermes-experts-plugin)](https://github.com/tuancookiez-hub/hermes-experts-plugin/tree/v1.0.0)
+[![last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-experts-plugin/main)](https://github.com/tuancookiez-hub/hermes-experts-plugin/commits/main)
+[![verify](https://img.shields.io/github/actions/workflow/status/tuancookiez-hub/hermes-experts-plugin/verify.yml?branch=main)](https://github.com/tuancookiez-hub/hermes-experts-plugin/actions/workflows/verify.yml)
+
 ![Hero banner](assets/hero-banner.png)
 
 A **download-on-demand** expert catalog for [Hermes Desktop](https://hermes-agent.nousresearch.com).
